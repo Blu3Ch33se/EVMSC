@@ -1,5 +1,7 @@
 # SpaceDice Contract
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## Overview
 `SpaceDice` is a simple Ethereum smart contract written in Solidity. It's designed for rolling a dice with pseudo-random outcomes, primarily for demonstration and educational purposes. The contract is developed using Solidity version 0.8.0 or later.
 
